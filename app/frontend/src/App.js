@@ -22,7 +22,7 @@ function App() {
 
   return (
     <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h1>Login Demo</h1>
+      <h1>Login Demo Assignment</h1>
       <input
         type="email"
         placeholder="Email"
